@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#082b59">
+<meta name="description" content="eYuMi — Uganda's online marketplace. Shop fashion, shoes, electronics and home essentials with convenient delivery.">
+<title>eYuMi | Uganda's Online Shopping Marketplace</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="utility"><div class="container utility-inner"><span>🚚 Delivering happiness across Uganda</span><div><a href="#delivery">Delivery information</a><a href="#help">Help centre</a><a href="https://wa.me/256753125985" target="_blank" rel="noopener">☎ +256 753 125 985</a></div></div></div>
+<header class="site-header">
+ <div class="container header-main">
+  <a class="brand" href="#home" aria-label="eYuMi home"><img src="assets/eyumi-logo.png" alt="eYuMi app logo"></a>
+  <button class="category-trigger" id="categoryTrigger" type="button">☰ <span>All Categories</span></button>
+  <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Search products, brands and more..." aria-label="Search products"><select id="searchCategory" aria-label="Search category"><option value="All">All categories</option><option>Clothes</option><option>Shoes</option><option>Bags</option><option>Electronics</option><option>Home</option><option>Groceries</option></select><button aria-label="Search">⌕</button></form>
+  <div class="header-actions">
+   <button class="header-action" id="wishlistOpen" type="button"><span class="action-icon">♡</span><span>Wishlist</span><b class="counter" id="wishCount">0</b></button>
+   <button class="header-action" id="cartOpen" type="button"><span class="action-icon">🛒</span><span>Cart</span><b class="counter" id="cartCount">0</b></button>
+   <button class="header-action account-action" id="accountOpen" type="button"><span class="action-icon">♙</span><span>My Account</span></button>
+  </div>
+ </div>
+ <nav class="main-nav"><div class="container nav-inner">
+  <a class="active" href="#home">Home</a><a href="#products" data-navcat="Clothes">Fashion</a><a href="#products" data-navcat="Shoes">Shoes</a><a href="#products" data-navcat="Bags">Bags & Accessories</a><a href="#products" data-navcat="Electronics">Electronics</a><a href="#products" data-navcat="Home">Home & Kitchen</a><a href="#products" data-navcat="Groceries">Groceries</a><a href="#deals">Deals <span class="hot">HOT</span></a>
+ </div></nav>
+</header>
+<main id="home">
+ <section class="container main-layout">
+  <aside class="sidebar">
+   <h3>Shop by Category <span>›</span></h3>
+   <a href="#products" data-cat="Clothes">👕 <span>Men's & Women's Fashion</span></a>
+   <a href="#products" data-cat="Shoes">👟 <span>Shoes</span></a>
+   <a href="#products" data-cat="Bags">👜 <span>Handbags & Accessories</span></a>
+   <a href="#products" data-cat="Groceries">🥑 <span>Groceries</span></a>
+   <a href="#products" data-cat="Electronics">📱 <span>Electronics</span></a>
+   <a href="#products" data-cat="Electronics">🎧 <span>Phone Accessories</span></a>
+   <a href="#products" data-cat="Home">🍳 <span>Home & Kitchen</span></a>
+   <a href="#products" data-cat="All">▦ <span>All products</span></a>
+   <a class="deal-link" href="#deals">⚡ Today's deals <b>→</b></a>
+  </aside>
+  <section class="hero" aria-label="eYuMi welcome">
+   <div class="hero-copy"><span class="eyebrow">UGANDA'S ONLINE MARKETPLACE</span><h1>Welcome to<br><strong>eYuMi</strong></h1><h2>Shop what you love.<br><em>We'll help bring it to you.</em></h2>
+    <p>Discover fashion, shoes, electronics, groceries and home essentials in one convenient place.</p>
+    <a class="orange-button" href="#products">Shop Now <span>→</span></a>
+    <div class="hero-points"><span>✓ Easy ordering</span><span>✓ Delivery across Uganda</span><span>✓ Flexible payment options</span></div>
+   </div>
+   <div class="hero-visual"><img src="assets/eyumi-logo.png" alt="eYuMi app logo"><div class="floating-tag">🚚 Delivery available</div></div>
+  </section>
+  <aside class="right-rail">
+   <div class="rail-card payments-card"><h3>Safe & Easy Payments</h3><div><b class="pay-badge mtn">MTN</b><span><strong>MTN Mobile Money</strong><small>Coming soon</small></span></div><div><b class="pay-badge airtel">A</b><span><strong>Airtel Money</strong><small>0753 125 985</small></span></div><div><b class="pay-badge bank">▤</b><span><strong>Bank Transfer</strong><small>Details on request</small></span></div><div><b class="pay-badge cash">▣</b><span><strong>Cash on Delivery</strong><small>Where available</small></span></div></div>
+   <div class="rail-card delivery-card" id="delivery"><h3>We deliver across Uganda</h3><p>Choose your town at checkout. We'll confirm availability and delivery fees.</p><a href="#delivery-info">Learn more →</a></div>
+   <a class="whatsapp-card" href="https://wa.me/256753125985?text=Hello%20eYuMi%2C%20I%20need%20shopping%20assistance." target="_blank" rel="noopener"><span>◉</span><div><strong>Order on WhatsApp</strong><small>Chat with our team</small></div><b>→</b></a>
+  </aside>
+ </section>
+ <section class="container benefit-strip">
+  <div><b>✓</b><span><strong>Easy ordering</strong><small>Simple shopping experience</small></span></div>
+  <div><b>↻</b><span><strong>Helpful support</strong><small>We're here to help</small></span></div>
+  <div><b>▣</b><span><strong>Payment options</strong><small>Choose how you pay</small></span></div>
+  <div><b>♧</b><span><strong>Delivery options</strong><small>Across selected Uganda towns</small></span></div>
+ </section>
+ <section class="container categories-section" id="categories">
+  <div class="section-heading"><div><span class="eyebrow">BROWSE THE MARKETPLACE</span><h2>Shop by category</h2></div><a href="#products">View all categories →</a></div>
+  <div class="category-grid">
+   <a href="#products" data-cat="Clothes"><i>👕</i><strong>Fashion</strong><small>Men & women</small></a>
+   <a href="#products" data-cat="Shoes"><i>👟</i><strong>Shoes</strong><small>Everyday style</small></a>
+   <a href="#products" data-cat="Bags"><i>👜</i><strong>Bags</strong><small>Carry in style</small></a>
+   <a href="#products" data-cat="Electronics"><i>📱</i><strong>Electronics</strong><small>Tech & accessories</small></a>
+   <a href="#products" data-cat="Groceries"><i>🥑</i><strong>Groceries</strong><small>Daily essentials</small></a>
+   <a href="#products" data-cat="Home"><i>🍳</i><strong>Home & Kitchen</strong><small>For your space</small></a>
+  </div>
+ </section>
+ <section class="container deals-section" id="deals"><div class="deal-banner"><div><span class="eyebrow">THE eYuMi MARKETPLACE</span><h2>Everyday finds.<br><em>One easy place.</em></h2><p>Browse the catalogue and send your order directly to our team.</p><a class="orange-button" href="#products">Explore products →</a></div><div class="deal-art">🛍️</div></div></section>
+ <section class="container products-section" id="products">
+  <div class="section-heading"><div><span class="eyebrow">PICKED FOR YOU</span><h2 id="productHeading">Popular Products</h2><p>Browse the current sample catalogue. <a href="policies.html">Review our cancellation, returns and warranty policy.</a></p></div><span class="result-count" id="resultCount"></span></div>
+  <div class="filter-row" id="filters"><button class="selected" data-filter="All">All products</button><button data-filter="Clothes">Fashion</button><button data-filter="Shoes">Shoes</button><button data-filter="Bags">Bags</button><button data-filter="Electronics">Electronics</button><button data-filter="Home">Home & Kitchen</button><button data-filter="Groceries">Groceries</button></div>
+  <div class="product-grid" id="productGrid"></div>
+  <p class="sample-note">Product names, photos and prices shown here are sample catalogue entries. Confirm stock and final prices with eYuMi before payment.</p>
+ </section>
+ <section class="container info-section" id="delivery-info">
+  <div class="info-panel"><span class="eyebrow">DELIVERY INFORMATION</span><h2>Shopping made convenient.</h2><p>We currently list selected delivery towns. Send your order and our team will confirm service availability, delivery cost and estimated timing before you pay.</p><div class="town-chips"><span>Kampala</span><span>Jinja</span><span>Kamuli</span><span>Iganga</span><span>Mbale</span><span>Other towns on request</span></div></div>
+  <div class="info-panel" id="payments"><span class="eyebrow">PAYMENT OPTIONS</span><h2>Choose how you pay.</h2><ul><li><strong>Airtel Money:</strong> 0753 125 985</li><li><strong>MTN Mobile Money:</strong> Coming soon</li><li><strong>Bank transfer:</strong> Details provided on request</li><li><strong>Cash on delivery:</strong> Where available</li></ul><p class="small-note">This website does not collect or automatically verify payments. Never share your mobile-money PIN.</p></div>
+ </section>
+ <section class="container help-section" id="help"><div><span class="eyebrow">NEED A HAND?</span><h2>We're happy to help.</h2><p>Ask about a product, delivery area or how to place an order.</p></div><a class="orange-button" href="https://wa.me/256753125985?text=Hello%20eYuMi%2C%20I%20need%20help." target="_blank" rel="noopener">Chat with eYuMi →</a></section>
+</main>
+<footer><div class="container footer-grid">
+ <div><a class="footer-logo" href="#home"><img src="assets/eyumi-logo.png" alt="eYuMi logo"></a><p>Your online shopping marketplace. Shop easy and get it delivered.</p></div>
+ <div><h3>Explore</h3><a href="#categories">Categories</a><a href="#products">Products</a><a href="#deals">Marketplace</a></div>
+ <div><h3>Customer Care</h3><a href="#delivery-info">Delivery information</a><a href="#payments">Payment options</a><a href="policies.html">Returns, refunds & warranty</a><a href="#help">Help centre</a></div>
+ <div><h3>Contact eYuMi</h3><a href="https://wa.me/256753125985" target="_blank" rel="noopener">WhatsApp: +256 753 125 985</a><a href="tel:+256753125985">Call our team</a><span>Airtel Money: 0753 125 985</span></div>
+ </div><div class="container footer-bottom"><span>© <span id="year"></span> eYuMi. All rights reserved.</span><span>Made for shoppers in Uganda 🇺🇬</span></div></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping panel"><div class="drawer-head"><h2 id="drawerTitle">Your Cart</h2><button id="drawerClose" aria-label="Close">×</button></div><div id="drawerContent"></div></aside>
+<div class="toast" id="toast" role="status"></div>
+<div class="mobile-nav"><a href="#home"><b>⌂</b>Home</a><a href="#categories"><b>▦</b>Categories</a><button id="mobileWish"><b>♡</b>Wishlist</button><button id="mobileCart"><b>🛒</b>Cart</button></div>
+<script src="supabase-config.js"></script>
+<script src="script.js"></script>
+</body></html>
