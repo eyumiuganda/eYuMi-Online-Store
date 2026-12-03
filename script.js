@@ -13,7 +13,7 @@ const products=[
 {id:9,name:"Grocery essentials pack",cat:"Groceries",price:45000,emoji:"🥑",tag:"Groceries"},
 {id:10,name:"Phone accessories set",cat:"Electronics",price:30000,emoji:"🔌",tag:"Electronics"},
 {id:11,name:"Women's casual dress",cat:"Clothes",price:75000,emoji:"👗",tag:"Fashion"},
-{id:12,name:"Travel handbag",cat:"Bags",price:68000,emoji:"🎒",tag:"Bags"}
+{id:12,name:"Travel handbag",cat:"Bags",price:68000,emoji:"🎒",tag:"Bags"},
 {id:13,name:"Smart Watch",cat:"Electronics",price:85000,emoji:"⌚",tag:"New"}];
 let cart=[],wishlist=[],activeCategory="All";
 const money=n=>"UGX "+Number(n).toLocaleString("en-US");
